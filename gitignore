@@ -1,0 +1,7 @@
+# Rahasia
+API.Key
+.env
+
+# Sistem
+.DS_Store
+node_modules/

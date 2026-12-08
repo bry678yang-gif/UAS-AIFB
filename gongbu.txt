@@ -1,0 +1,807 @@
+PROPOSAL KELAYAKAN BISNIS KOREAN STUDY CAFE
+“GONGBU CAFE”
+ 
+Disusun untuk Memenuhi Tugas Mata Kuliah AI For Business 
+
+
+
+ 
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Disusun Oleh:
+Bryan Yang                 	130226007
+Christian Jaya Saputra       	130226030
+Helen Iskandar                    	130226037
+Clarissa Aurelia Susanto     	130226045
+
+
+PROGRAM STUDI MANAJEMEN
+FAKULTAS BISNIS DAN EKONOMIKA
+UNIVERSITAS SURABAYA
+2026
+
+
+
+DAFTAR ISI
+DAFTAR ISI	1
+1. Executive Summary	1
+2. Business Description	1
+2.1 Konsep dan Proposisi Nilai	1
+2.2 Pembeda yang Disarankan	2
+2.3 Contoh Menu	2
+2.4 Kebijakan Membawa Makanan	2
+2.5 Ukuran dan Tata Ruang	3
+2.6 Operasional	4
+2.7 Legalitas dan Perizinan	5
+3. Market Analysis	5
+3.1 Basis Mahasiswa	5
+3.2 Perilaku Pasar	5
+3.3 Pola Kunjungan yang Perlu Dimodelkan	5
+3.4 Analisis Kompetitor	5
+3.5 Posisi yang Disarankan	9
+3.6 Analisis SWOT	9
+4. Location Analysis	10
+4.1 Kerangka Penilaian (Bobot yang Disarankan)	10
+4.2 Pengamatan Awal	11
+5. Customer Profile	11
+5.1 Implikasi bagi bisnis	12
+6. Financial Projection	12
+6.1 Dana Awal (Perkiraan)	12
+6.2 Asumsi Operasional Bulanan	13
+6.3 Proyeksi 5 Tahun: Pertumbuhan, Arus Kas, NPV, dan Payback	13
+6.4 Arus Kas Bulanan Tahun Pertama, Skenario Dasar	15
+6.5 Cara Membaca Hasil	16
+6.6 Cara Memperbaiki Ekonomi Bisnis	17
+7. Branding	17
+8. Marketing Plan	18
+8.1 Posisi Pemasaran	18
+8.2 Strategi dan Program	18
+8.3 Sumber Pendapatan yang Didukung Pemasaran	19
+8.4 Anggaran	20
+9. Risk Assessment	20
+10. Appendix	20
+Lampiran A. Rencana Waktu	20
+Lampiran B. Langkah Berikutnya	21
+Lampiran C. Sumber Riset Singkat	21
+Lampiran D. Hasil Analisis AI Dashboard terhadap kompetitor	22
+
+
+
+1. Executive Summary
+Konsep. Kafe dua lantai bertema Korea yang membagi ruang berdasarkan tingkat kebisingan. Lantai 2 diperuntukkan bagi belajar tenang, sedangkan lantai 1 berisi pantry, area santai, dan area bermain yang boleh ramai. Menu memadukan makanan dan minuman Korea dengan menu umum, dan pelanggan diperbolehkan membawa makanan sendiri. Target utama adalah mahasiswa dan pekerja WFH.
+Poin kunci
+Ukuran yang direkomendasikan: sekitar 80 kursi, bangunan ±280 m² (2 lantai × ±140 m²), pada lahan ±400–450 m² agar parkir depan muat ±6–8 mobil dan ±40–50 motor.
+Lokasi: data yang ada belum cukup untuk memilih antara kawasan Tenggilis (dekat Ubaya) dan Siwalankerto (dekat Petra). Laporan ini menyediakan kerangka penilaian dan satu hipotesis awal yang perlu diuji.
+Risiko terbesar: kebijakan boleh membawa makanan sendiri menekan penjualan F&B per orang. Pendapatan perlu ditopang oleh keanggotaan dan sewa event.
+Kebutuhan dana awal kasar: Rp1,2–1,6 miliar untuk model sewa bangunan lalu renovasi. Titik impas operasional ±95 pelanggan per hari. Pada proyeksi bulanan, hanya skenario optimis yang balik modal dalam 5 tahun.
+Pembeda: dari riset singkat, kafe Korea di Surabaya kuat pada makanan dan estetika, sedangkan kafe tempat nugas didominasi kopi. Belum ditemukan pemain yang menggabungkan keduanya dengan zonasi kebisingan yang jelas di sekitar dua kampus target. Hal ini harus dipastikan lewat survei langsung.
+2. Business Description
+2.1 Konsep dan Proposisi Nilai
+Janji kepada pelanggan: tempat belajar yang benar-benar nyaman dan tenang, dengan suasana dan jajanan Korea, tanpa harus memilih antara fokus dan bersosialisasi.
+2.2 Pembeda yang Disarankan
+Zonasi suara yang tegas: Silent Zone, Collab Zone (bicara pelan), dan Social/Play Zone (boleh ramai). Aturan ditulis jelas dan ditegakkan oleh staf.
+Ramyeon dan snack station swalayan, cocok bagi pelanggan yang membawa makanan sendiri tetapi ingin menambah item hangat.
+Paket kelas bahasa Korea atau klub belajar TOPIK bersama pengajar mitra. Contoh pembanding: Cafe Jalan Korea di Jemursari yang awalnya sekolah bahasa Korea dan kini menjadi tempat berkumpul pelajar bahasa Korea.
+Nuansa Korea yang tidak berlebihan: interior hangat bergaya kafe Seoul, huruf Hangeul pada signage dan menu, serta playlist K-indie/lo-fi.
+2.3 Contoh Menu
+Makanan Korea: tteokbokki, kimbap, corndog, hotteok, bibimbap bowl, Korean fried chicken, bingsu musiman.
+Minuman Korea: dalgona, strawberry milk, banana milk, yuja tea, matcha latte.
+Menu umum: kopi susu, americano, teh, nasi ayam, pasta, roti, dan camilan.
+Retail kecil: rak snack dan minuman Korea (margin lebih baik dan mudah dibawa pulang).
+Pastikan bahan dan produk Korea berstatus halal dan urus sertifikasi halal sejak awal. Cek ketentuan BPJPH terbaru untuk usaha kecil dan menengah.
+2.4 Kebijakan Membawa Makanan
+Diperbolehkan, dengan aturan sederhana: minimal memesan satu minuman, makanan berbau tajam hanya di Social Zone, dan sampah wajib dibuang. Tanpa aturan ini, area belajar mudah dipakai berjam-jam tanpa pembelian apa pun.
+2.5 Ukuran dan Tata Ruang
+Titik Koma Tenggilis yang menjadi acuan berformat kafe kecil. Untuk konsep tiga zona dengan parkir, ukuran itu terlalu kecil. Acuan perencanaan kasar: ±1,5–2 m² per kursi untuk area belajar (termasuk sirkulasi), dan lebih lega untuk area sosial.
+Opsi
+Kapasitas
+Bangunan dan parkir
+Catatan
+A. Compact
+±50 kursi
+±180 m²; parkir ±3–4 mobil dan 25 motor
+Investasi lebih rendah, tetapi sulit mencapai titik impas karena kapasitas jam sibuk cepat habis
+B. Rekomendasi
+±80 kursi
+±280 m² dua lantai; lahan ±400–450 m²
+Cukup untuk tiga zona, ruang pantry, dan parkir yang berarti
+C. Large
+±120 kursi
+±420 m²
+Hanya masuk akal jika kafe pesaing sering penuh dan sewa masih terjangkau
+
+Saran: mulai dengan opsi B, tetapi siapkan struktur agar penambahan kursi atau area outdoor mudah.
+Alokasi ruang opsi B (perkiraan)
+Lantai 1 (±140 m², ±30 kursi):
+Pantry/bar dan dapur: ±35 m²
+Kasir, display, dan retail snack: ±10 m²
+Social/Play Zone (board game, konsol, photo corner, area cover dance kecil): ±45 m²
+Area makan dan santai: ±30 m²
+Toilet, gudang, musala kecil, dan ruang staf: ±20 m²
+Lantai 2 (±140 m², ±50 kursi):
+Silent Zone (meja individu, sekat, colokan di tiap kursi): ±45 m², ±24 kursi
+Collab Zone (meja kelompok, bicara pelan): ±45 m², ±24 kursi
+2 ruang telepon/meeting kecil: ±16 m²
+Toilet dan sirkulasi: ±34 m²
+Prinsip desain
+Area ramai di lantai 1 dan area tenang di lantai 2 karena suara naik ke atas. Gunakan plafon peredam dan sekat kaca di area bermain.
+Siapkan satu area tenang kecil di lantai 1 untuk pengunjung yang tidak bisa naik tangga.
+Colokan listrik di hampir semua kursi, wifi dua jalur, dan pencahayaan merata (hindari area dekat jendela yang gelap di malam hari).
+Cek kekuatan struktur lantai 2 untuk beban furnitur dan pengunjung.
+Parkir: alokasikan ±200 m² di depan untuk ±6–8 mobil dan ±40–50 motor. Mahasiswa mayoritas bermotor, sehingga parkir motor lebih penting daripada mobil. Atur arus keluar-masuk agar tidak menutup jalan dan memicu keluhan tetangga.
+2.6 Operasional
+Jam buka: 10.00–22.00 (diperpanjang sampai tengah malam pada musim ujian). Pertimbangkan buka lebih pagi untuk segmen WFH.
+Tim awal (±7 orang): supervisor, 2 barista, 2 kitchen, dan 2 kasir/floor. Tambah tenaga paruh waktu pada akhir pekan dan musim ujian.
+Sumber pendapatan
+Penjualan F&B (utama)
+Paket member (harian, mingguan, bulanan) dengan kredit F&B
+Sewa area untuk event, kelas, atau komunitas
+Retail snack dan minuman Korea
+2.7 Legalitas dan Perizinan
+Hal yang perlu dicek: NIB dan kesesuaian KBLI, PBG dan SLF untuk bangunan dua lantai, kesesuaian peruntukan lahan, izin parkir dan persetujuan lingkungan tetangga, sertifikat halal, PIRT atau izin pangan bila ada produk kemasan, serta pajak daerah (PBJT) atas makanan dan minuman. Konfirmasi dengan Pemkot Surabaya dan konsultan perizinan.
+3. Market Analysis
+3.1 Basis Mahasiswa
+Data resmi jumlah mahasiswa Ubaya dan Petra saat ini belum ditemukan. Satu angka lama: UK Petra tercatat 7.807 mahasiswa aktif pada semester gasal 2017/2018. Gunakan angka terbaru dari kedua kampus (kampus, PDDikti, atau tanya langsung) sebagai dasar proyeksi.
+3.2 Perilaku Pasar
+Kafe sebagai tempat nugas, rapat, dan kerja jarak jauh sudah menjadi kebiasaan, terutama setelah tren work from anywhere pasca pandemi. Budaya kafe Korea sendiri identik dengan belajar dan bekerja di kafe, dan banyak pemain di Korea menjual tempat belajar berbasis keanggotaan.
+3.3 Pola Kunjungan yang Perlu Dimodelkan
+Puncak: sore sampai malam pada hari kuliah, dan musim UTS/UAS.
+Turun tajam saat libur semester (kira-kira Juli–Agustus dan Januari–Februari). Siapkan dana cadangan dan program untuk segmen WFH pada masa itu.
+Pekerja WFH mengisi jam pagi–siang yang biasanya sepi.
+3.4 Analisis Kompetitor
+Bagian ini berasal dari riset web singkat. Data jam buka, harga, dan kapasitas kemungkinan sudah berubah, sehingga perlu survei langsung ke tiap titik.
+Bagian ini berasal dari riset web singkat, dan untuk Titik Koma serta Cafe Jalan Korea ditambah analisis review Google Maps (Bagian 3.4.1). Data jam buka, harga, dan kapasitas kemungkinan sudah berubah, sehingga perlu survei langsung ke tiap titik.
+Kompetitor langsung: kafe bertema Korea
+Cafe Jalan Korea (Jemursari). Dua lantai, dipimpin pemilik warga Korea, berawal dari sekolah bahasa. Menu andalan tteokbokki dan bibimbap. Kuat pada keaslian dan komunitas pembelajar bahasa. Pada data 2023 buka Selasa–Minggu sekitar 11.30–21.30. Celah: bukan konsep area belajar bersuasana tenang. Jemursari berada di koridor Surabaya Selatan, sehingga jaraknya ke kedua lokasi perlu dicek.
+Haewoo Bakery & Coffee / Haewoo One Stop Korean Food. Dikenal sebagai pelopor bakery bertema Korea di Surabaya, buka pagi sampai malam. Cabang makanan ada di Gunawangsa MERR. Kuat pada roti dan merek. Celah: lokasi relatif jauh dari kampus target.
+Kompetitor tidak langsung: kafe nugas dan kopi
+Kopi Titik Koma (Tenggilis dan jaringan). Berdiri sejak 2016 dengan lebih dari 50 outlet. Outlet Tenggilis digambarkan kecil dan hangat, dan cukup dikenal sebagai tempat nugas dengan harga bersahabat. Karena menjadi acuan ukuran, perlakukan juga sebagai pesaing langsung untuk pelanggan mahasiswa di Tenggilis.
+One Eighteenth Coffee (Jl. Siwalankerto No. 118). Buka sekitar 10.00–23.00. Sangat dekat dengan Petra dan sudah ada riset kampus tentang loyalitas pelanggannya. Pesaing utama di lokasi Siwalankerto.
+Jaringan kopi nasional (Janji Jiwa, Kopi Kenangan, Starbucks, Excelso, dan sejenisnya): unggul pada harga, kecepatan, dan merek; lemah pada kapasitas duduk lama dan zonasi.
+Substitusi
+Perpustakaan kampus (gratis, tetapi jam terbatas dan sering penuh saat ujian).
+Kamar kos dan apartemen sekitar kampus, termasuk ruang belajar bersama bila ada.
+3.4.1 Hasil Analisis AI atas Review Google Maps
+Dua kompetitor dibaca lewat dashboard analisis review buatan tim: review Google Maps ditempel, lalu AI merangkum pola keunggulan dan kekurangan beserta berapa kali tiap pola muncul. Hasil lengkapnya ada di Lampiran D. Sampelnya kecil (8 review untuk Titik Koma, 14 untuk Cafe Jalan Korea) dan dashboard sendiri menandai keandalannya rendah untuk yang pertama, sedang untuk yang kedua. Temuan di bawah menunjuk arah; sebagai ukuran pasar, angkanya belum bisa dipegang sampai survei di Bagian 4 selesai.
+Aspek
+Titik Koma
+Cafe Jalan Korea
+Outlet yang dianalisis
+Rungkut
+Jemursari
+Skor analisis AI (skala 10)
+4,6
+7,7
+Jumlah review dan keandalan
+8 review, rendah
+14 review, sedang
+Kisaran harga
+Rp25–50 ribu
+Rp25–75 ribu
+Keunggulan yang berulang
+Cocok untuk WFH (6 dari 8); suasana nyaman (7 dari 8); tempat luas, kursi nyaman, colokan banyak (2 dari 8)
+Makanan enak dan porsi besar (5 dari 14); harga terjangkau (6 dari 14); suasana Kpop dan karaoke di lantai 2 (3 dari 14)
+Kekurangan yang berulang
+Barista kurang sopan (2 dari 8); parkir mobil hanya 2–3 slot (2 dari 8); mix platter dingin dengan porsi kecil (1 dari 8)
+Pelayanan lambat dan komunikasi kurang (4 dari 14); bau makanan dan bunyi alat masak logam (2 dari 14); tutup hari Senin dan stok habis tidak diinfokan (2 dari 14)
+
+Titik Koma menang di hal yang dicari orang yang mau nugas. Enam dari delapan review menyebutnya cocok untuk WFH, tujuh menyebut suasananya nyaman (salah satunya karena musik diputar pelan), dan meja serta colokan yang banyak membuat orang betah. Kelemahannya ada di dapur dan di kasir: satu review mengeluh mix platter sudah dingin dengan porsi sedikit, dua mengeluhkan cara bicara barista, dua lagi parkir mobil yang hanya muat 2–3 kendaraan.
+Cafe Jalan Korea terbalik. Makanan dan suasana Korea konsisten mendapat bintang 5, tetapi bintang 1 menumpuk di layanan: pesanan lama datang, komunikasi saat memesan buruk, dan pelanggan tidak diberi tahu waktu nasi habis. Dua review lain mengeluhkan bau makanan yang menempel di pakaian dan suara alat masak logam, yang menunjukkan dapurnya dekat dengan area duduk (ini dugaan dari review dan perlu dicek saat survei). Tidak ada satu pun poin utama tentang belajar atau nugas dalam hasilnya.
+Kalau kedua gambaran ditumpuk, celahnya kelihatan. Kafe nugas yang bagus kurang di makanan dan keramahan; kafe Korea yang bagus kurang di layanan dan tidak punya ruang belajar. Tabel berikut memetakan apa yang Gongbu tiru dan apa yang harus dibenahi sejak rancangan.
+Temuan
+Asal
+Tindakan di Gongbu
+Colokan banyak, musik pelan, dan kursi nyaman membuat orang menetap
+Titik Koma
+Sudah ada di rencana ruang (Bagian 2.5). Tulis sebagai standar minimum harian: colokan tiap kursi berfungsi, wifi dites tiap pagi, volume musik dibatasi.
+Porsi besar dengan harga Rp25–75 ribu
+Jalan Korea
+Menu inti Korea dipatok di Rp25–50 ribu; satu atau dua paket sharing boleh mendekati Rp75 ribu. Masih sejalan dengan pendapatan Rp42 ribu per pelanggan di Bagian 6.
+Suasana Kpop dan karaoke
+Jalan Korea
+Dipakai untuk Social/Play Zone di lantai 1. Lantai 2 tetap tenang.
+Barista dinilai kurang sopan
+Titik Koma
+Naskah sapaan dan cara menangani keluhan dilatih sebelum soft opening; sikap staf dibaca lagi dari review tiap bulan.
+Mix platter sudah dingin, porsi kecil
+Titik Koma
+Menu panas dimasak setelah dipesan, dan ukuran porsi ditulis jelas di menu.
+Parkir mobil hanya 2–3 slot
+Titik Koma
+Rencana 6–8 mobil dan 40–50 motor (Bagian 2.5) menjadi syarat lokasi, masuk ke kerangka penilaian Bagian 4.1.
+Pesanan lambat, komunikasi buruk
+Jalan Korea
+Pesan lewat QR di meja dengan nomor antrean dan perkiraan waktu; staf mengabari pelanggan bila pesanan mundur.
+Bau makanan dan bunyi alat logam
+Jalan Korea
+Dapur tetap di lantai 1 dengan exhaust hood; area tenang di lantai 2 memakai alat saji non-logam atau beralas peredam.
+Tutup Senin, stok habis tanpa kabar
+Jalan Korea
+Buka tujuh hari (cek dampaknya ke biaya tenaga kerja, karena Bagian 6 sudah mengasumsikan 30 hari operasional); status menu habis tampil di menu QR; jam buka di Google Maps selalu diperbarui.
+
+
+3.5 Posisi yang Disarankan
+Dua kompetitor tadi meninggalkan tempat kosong di tengah. Titik Koma kuat sebagai tempat nugas tetapi lemah di makanan dan keramahan; Cafe Jalan Korea kuat di makanan dan suasana tetapi lambat melayani dan tidak menyediakan ruang belajar. Gongbu mengambil tempat di antaranya: tempat belajar paling nyaman di kawasan kampus, dengan makanan Korea berporsi besar dan layanan yang tidak membiarkan pelanggan menunggu tanpa kabar. Nuansa Korea tetap menjadi tema, dan alasan datangnya adalah ruang yang bisa dipakai fokus. Ukuran keberhasilannya jam duduk yang produktif dan pelanggan yang kembali; jumlah foto di media sosial akan mengikuti.
+
+3.6 Analisis SWOT
+Aspek
+Uraian
+Kekuatan
+Konsep zonasi yang jelas; parkir rencana 6–8 mobil dan 40–50 motor, sementara review Titik Koma mengeluhkan parkir mobil yang hanya 2–3 slot; dapur di lantai 1 dan area tenang di lantai 2 sehingga bau dan bunyi masak tidak naik; nuansa Korea yang sedang tren; segmen pelanggan padat dan berulang
+Kelemahan
+Investasi bangunan dua lantai dan lahan parkir besar; ketergantungan pada musim akademik; pendapatan F&B per orang tertekan kebijakan bawa makanan; kualitas layanan belum teruji, padahal kedua kompetitor kehilangan nilai di sini dan tim ±7 orang baru terbentuk menjelang buka
+Peluang
+Belum terlihat kompetitor yang menggabungkan zona belajar tenang dengan konsep Korea di area kampus ini; keluhan layanan di dua kompetitor (2 dari 8 dan 4 dari 14 review) membuka ruang bagi kafe yang ramah dan jelas soal waktu serta stok; hari Senin saat Cafe Jalan Korea tutup; segmen WFH, kelas bahasa Korea, dan event komunitas
+Ancaman
+Pesaing mapan dan murah di sekitar kampus (Titik Koma sudah memegang citra nugas di Rp25–50 ribu); tren Korea yang bisa jenuh; pelanggan yang duduk lama tanpa membeli; keluhan tetangga soal bising dan parkir; risiko banjir
+
+4. Location Analysis
+4.1 Kerangka Penilaian (Bobot yang Disarankan)
+Kriteria
+Bobot
+Arus pelanggan dari kampus, diukur lewat hitung manual 3 hari
+25%
+Kepadatan kos dan apartemen dalam radius 1 km
+15%
+Intensitas persaingan langsung dan tidak langsung
+15%
+Harga sewa dan kesesuaian bangunan, termasuk kemungkinan 2 lantai
+15%
+Parkir dan akses, termasuk kemacetan jam pulang kuliah
+10%
+Risiko banjir dan keamanan lingkungan
+10%
+Potensi segmen WFH dan warga sekitar
+5%
+Visibilitas dari jalan
+5%
+
+4.2 Pengamatan Awal
+Tenggilis (dekat Ubaya). Sudah ada Kopi Titik Koma Tenggilis yang kecil dan menjadi acuan. Pemkot Surabaya menyebut kawasan depan SMAN 14 Tenggilis termasuk titik prioritas penanganan banjir tahun ini, sehingga riwayat genangan di alamat spesifik perlu dicek sebelum menyewa.
+Siwalankerto (dekat Petra). Petra memiliki program desain, arsitektur, dan kreatif yang membutuhkan meja lebar dan lama duduk, ditambah banyak mahasiswa dari luar kota. Kompetitor langsung sudah ada, misalnya One Eighteenth, sehingga harga sewa dan persaingan perlu diukur ketat.
+Hipotesis awal untuk diuji (bukan kesimpulan): Siwalankerto berpotensi lebih padat arus mahasiswa dan lebih cocok bagi pelanggan yang lama duduk, tetapi persaingannya juga lebih terlihat. Tenggilis mungkin lebih longgar tetapi bergantung pada kualitas arus dari Ubaya. Hanya data lapangan yang dapat memutuskan.
+5. Customer Profile
+Segmen
+Kebutuhan dan perilaku
+Karakter nilai
+Mahasiswa (utama)
+Nugas, belajar kelompok, persiapan UTS/UAS, skripsi, rapat organisasi
+Sensitif harga, datang berkelompok, tinggal lama
+Pekerja WFH / freelancer (utama)
+Wifi stabil, colokan, ruang tenang, area telepon, jam buka panjang
+Daya beli lebih tinggi; jam kunjung lebih tersebar (pagi sampai siang)
+Komunitas K-pop (tambahan)
+Latihan cover dance, nonton bareng, ulang tahun idola
+Cocok dengan Social/Play Zone dan sewa event
+
+5.1 Implikasi bagi bisnis
+Mahasiswa menjadi penggerak volume pada sore sampai malam di hari kuliah dan musim ujian, sehingga program harga khusus jam sepi dan paket kelompok relevan.
+Pekerja WFH mengisi jam pagi–siang dan menjadi penyangga saat libur semester melalui WFH pass dan keanggotaan.
+Komunitas dan pelajar bahasa Korea memperkuat identitas tema serta membuka pendapatan dari sewa area dan kelas.
+Survei 50–100 mahasiswa per kampus (lihat Bagian 4.3) akan memperjelas profil ini: lokasi nugas saat ini, lama duduk, pengeluaran, kekurangan yang dirasakan, dan minat terhadap konsep.
+6. Financial Projection
+Seluruh angka berikut adalah asumsi kasar dan sangat sensitif terhadap tiga hal: plafon pelanggan, biaya tetap, dan investasi renovasi.
+6.1 Dana Awal (Perkiraan)
+Komponen
+Perkiraan
+Renovasi dan interior ±280 m² (±Rp2,3 juta/m²)
+Rp650 juta
+Furnitur 80 kursi, meja, sofa, rak
+Rp100 juta
+Peralatan bar dan dapur
+Rp150 juta
+AC dan penambahan daya listrik
+Rp80 juta
+IT (wifi, POS, CCTV, colokan)
+Rp40 juta
+Branding, signage, pra-pembukaan (dipangkas dari Rp40 juta)
+Rp20 juta
+Perizinan
+Rp20 juta
+Total capex (dipakai pada NPV)
+Rp1.060 juta
+Dana cadangan operasional (dipisahkan dari capex)
+Rp150 juta
+
+Total kebutuhan dana awal ±Rp1,21 miliar (capex + dana cadangan), atau ±Rp1,45 miliar jika sewa setahun dibayar langsung. Anggaran pra-pemasaran Rp20 juta cukup untuk signage, desain identitas dasar, konten pembukaan, dan soft opening kecil. Kampanye besar tidak masuk, sehingga publikasi awal bergantung pada media sosial organik, kolaborasi dengan komunitas kampus, dan mulut ke mulut.
+6.2 Asumsi Operasional Bulanan
+Kebijakan area belajar gratis. Area belajar tidak dikenai tiket, biaya meja, atau minimum order. Pembelian F&B bersifat sukarela, sehingga proyeksi tidak memasukkan pendapatan tiket.
+Rata-rata transaksi Rp30.000. Angka ini adalah rata-rata pembelian per pelanggan yang bertransaksi, setara satu makanan ringan sampai sedang plus minuman, atau satu makanan utama tanpa tambahan. Pengunjung yang hanya belajar tanpa membeli tidak dihitung sebagai transaksi.
+Komponen per transaksi
+Nilai
+Pendapatan rata-rata per transaksi
+Rp30.000
+HPP F&B ±33%
+Rp9.900
+Pajak final 0,5% dari omzet
+Rp150
+Kontribusi per transaksi
+Rp19.950
+
+
+Biaya tetap bulanan ±Rp82 juta: gaji dan tunjangan ±Rp42 juta, sewa ±Rp20 juta, listrik/Wi-Fi/air ±Rp12 juta, pemasaran ±Rp1 juta, perawatan dan perlengkapan ±Rp5 juta, platform dan pembayaran ±Rp2 juta. Hari operasional 30 hari per bulan. Faktor musim: Januari dan Februari ×0,8, Juli ×0,75, Agustus ×0,9.
+BEP operasional (tanpa event): Rp82 juta ÷ Rp19.950 = 4.110 transaksi/bulan, atau ±137 transaksi/hari. Dengan event 1x per 3 bulan, kebutuhan turun menjadi ±134 transaksi/hari. Dengan belanja Rp30.000, BEP lebih tinggi dibanding versi lama (±103 transaksi/hari) karena kontribusi per transaksi turun dari Rp27.930 menjadi Rp19.950. Penghematan pemasaran Rp4 juta/bulan hanya menutup sebagian dampaknya.
+6.3 Batas Kapasitas Lahan dan Plafon Pelanggan
+Pada versi lama plafon datar di 80/120/160 transaksi/hari. Pada versi revisi, plafon itu menjadi titik awal yang tumbuh eksponensial setiap tahun sampai menyentuh batas kapasitas bangunan.
+Batas kapasitas fisik (opsi B: 80 kursi, ±280 m², jam buka 10.00–22.00 = 12 jam).
+Rumus: kursi × jam buka × utilisasi kursi ÷ lama duduk × konversi pembeli × (1 + transaksi bawa pulang/ojol).
+Parameter
+Pesimis
+Dasar
+Optimis
+Kursi × jam buka
+80 × 12
+80 × 12
+80 × 12
+Utilisasi rata-rata kursi (pagi sepi, malam ramai)
+45%
+55%
+65%
+Lama duduk rata-rata
+3 jam
+2,5 jam
+2,5 jam
+Pengunjung/hari
+144
+211
+250
+Konversi pengunjung yang membeli
+85%
+90%
+90%
+Tambahan bawa pulang/ojol
++5%
++10%
++10%
+Batas kapasitas (transaksi/hari)
+±130
+±210
+±250
+
+Jawaban singkat: batas maksimum sekitar 210 transaksi/hari pada skenario dasar, dengan rentang 130–250 tergantung utilisasi dan lama duduk. Di atas angka itu kursi penuh pada jam sibuk, dan pertumbuhan hanya bisa datang dari perluasan: area outdoor, opsi C (±120 kursi, ±420 m²), atau jam buka lebih panjang. Parkir (±6–8 mobil dan ±40–50 motor) bukan pembatas utama selama pengunjung mayoritas bermotor, tetapi perlu dipantau pada jam sibuk.
+Asumsi pertumbuhan. Jumlah transaksi per hari mengikuti jalur terendah dari tiga batas: tren bulanan (eksponensial), plafon tahunan (eksponensial), dan kapasitas lahan. Faktor musim dikalikan setelahnya.
+
+Parameter
+Pesimis
+Dasar
+Optimis
+Transaksi/hari bulan 1 (sebelum faktor musim)
+40
+50
+60
+Pertumbuhan tren per bulan (r)
+5%
+7%
+9%
+Plafon awal
+80
+120
+160
+Pertumbuhan plafon per tahun (g)
+12%
+15%
+20%
+Batas kapasitas lahan
+130
+210
+250
+Bulan plafon mulai membatasi tren
+19
+17
+15
+
+ 
+Transaksi per hari bulan normal (sebelum faktor musim)
+Akhir
+Pesimis
+Dasar
+Optimis
+Tahun 1 (bulan 12)
+68
+105
+155
+Tahun 2 (bulan 24)
+99
+157
+227
+Tahun 3 (bulan 36)
+111
+180
+250
+Tahun 4 (bulan 48)
+125
+207
+250
+Tahun 5 (bulan 60)
+130
+210
+250
+
+ 
+Skenario optimis menyentuh batas kapasitas (250) sekitar bulan ke-31 (pertengahan tahun ke-3) dan datar setelahnya. Skenario dasar baru menyentuh batas (±210) sekitar bulan ke-49 (awal tahun ke-5). Skenario pesimis tidak pernah melewati ±130 transaksi/hari, di bawah BEP ±137, sehingga bisnis tidak pernah mencapai titik impas operasional pada tata ruang ini.
+6.4 Skenario Event dan Sewa Tempat (Minimal 1x per 3 Bulan)
+Social/Play Zone dapat disewakan untuk cover dance K-pop, nonton bareng, ulang tahun idola, kelas atau klub TOPIK, workshop, dan gathering komunitas kampus. Event dijadwalkan pada bulan ke-3, 6, 9, 12, dan seterusnya. Bulan 6 dan 12 jatuh pada Januari dan Juli, yaitu masa libur semester, sehingga event membantu mengisi periode sepi.
+Asumsi per event
+Nilai
+Tarif sewa area (±4 jam, area lantai 1 dan Social Zone)
+Rp5.000.000
+Biaya variabel event (staf tambahan, kebersihan, listrik) 15% dari sewa
+Rp750.000
+Pajak final 0,5% dari sewa
+Rp25.000
+Peserta yang membeli F&B
+40 orang × Rp30.000 = Rp1.200.000
+Kontribusi F&B peserta (Rp19.950 × 40)
+Rp798.000
+Kontribusi bersih per event
+≈ Rp5.023.000
+Event per tahun
+4
+Pendapatan event per tahun (sewa + F&B)
+Rp24,8 juta
+Kontribusi bersih event per tahun
+≈ Rp20,1 juta
+
+ 
+Tarif Rp5 juta per event adalah asumsi yang belum diuji. Survei harga sewa ruang event di Surabaya Selatan dan penawaran ke komunitas kampus perlu dilakukan sebelum angka ini dipakai. Event diasumsikan berlangsung pada jam yang tidak menggusur pelanggan reguler, dan transaksi peserta dihitung terpisah dari transaksi reguler.
+Dampak event terhadap hasil investasi
+Skenario
+NPV tanpa event (Rp juta)
+NPV dengan event (Rp juta)
+Selisih
+Pesimis
+−2.375
+−2.299
++76
+Dasar
+−954
+−878
++76
+Optimis
+363
+439
++76
+
+ 
+Event 1x per 3 bulan menambah kontribusi ±Rp20 juta per tahun, atau ±Rp1,7 juta per bulan. Dampaknya positif tetapi kecil: setara ±84 transaksi F&B per bulan, atau ±3 transaksi/hari. Event berfungsi sebagai tambahan pendapatan dan alat promosi komunitas, bukan penopang utama.
+6.5 Proyeksi 5 Tahun: Pertumbuhan, Arus Kas, NPV, dan Payback
+Transaksi, pendapatan, dan arus kas tahunan
+ 
+Pesimis
+Dasar
+Optimis
+Investasi awal (bulan 0), Rp juta
+−1.060
+−1.060
+−1.060
+Rata-rata transaksi/hari, tahun 1
+50
+70
+94
+Rata-rata transaksi/hari, tahun 2
+83
+133
+193
+Rata-rata transaksi/hari, tahun 3
+99
+159
+229
+Rata-rata transaksi/hari, tahun 4
+111
+182
+234
+Rata-rata transaksi/hari, tahun 5
+121
+197
+234
+Pendapatan tahun 1 (F&B + event), Rp juta
+560
+775
+1.037
+Pendapatan tahun 2 (F&B + event), Rp juta
+926
+1.461
+2.110
+Pendapatan tahun 3 (F&B + event), Rp juta
+1.095
+1.738
+2.501
+Pendapatan tahun 4 (F&B + event), Rp juta
+1.223
+1.995
+2.556
+Pendapatan tahun 5 (F&B + event), Rp juta
+1.333
+2.151
+2.556
+Arus kas bersih tahun 1, Rp juta
+−608
+−465
+−291
+Arus kas bersih tahun 2, Rp juta
+−364
+−9
+423
+Arus kas bersih tahun 3, Rp juta
+−252
+175
+683
+Arus kas bersih tahun 4, Rp juta
+−167
+346
+719
+Arus kas bersih tahun 5, Rp juta
+−94
+450
+719
+
+ 
+Rata-rata transaksi/hari sudah termasuk faktor musim, sehingga lebih rendah daripada angka plafon.
+Hasil investasi
+Ukuran
+Pesimis
+Dasar
+Optimis
+NPV (12% per tahun, 60 bulan)
+−Rp2.299 juta
+−Rp878 juta
+Rp439 juta
+IRR per tahun
+Tidak tercapai
+−11,5%
+23,2%
+Payback period
+Tidak tercapai dalam 60 bulan
+Tidak tercapai dalam 60 bulan
+Bulan ke-40
+Discounted payback
+Tidak tercapai dalam 60 bulan
+Tidak tercapai dalam 60 bulan
+Bulan ke-48
+Kas kumulatif bulan ke-60
+−Rp2.545 juta
+−Rp562 juta
+Rp1.194 juta
+Dana puncak (defisit kumulatif terbesar)
+Rp2.545 juta (bulan 60)
+Rp1.569 juta (bulan 19)
+Rp1.351 juta (bulan 12)
+
+ 
+Dibandingkan versi lama (NPV dasar −Rp1.117 juta, optimis +Rp192 juta), skenario dasar membaik menjadi −Rp878 juta karena plafon yang tumbuh dan biaya tetap yang lebih rendah, tetapi tetap belum balik modal dalam 5 tahun. Jika proyeksi diperpanjang, skenario dasar baru mencapai payback di sekitar bulan ke-75 dan NPV baru positif mendekati tahun ke-10 (discounted payback sekitar bulan ke-113), dengan asumsi permintaan tetap di batas kapasitas dan tanpa renovasi atau penggantian peralatan. Hanya skenario optimis yang layak dalam 5 tahun (payback bulan ke-40, IRR 23,2%).
+6.6 Arus Kas Bulanan Tahun Pertama, Skenario Dasar
+Transaksi awal 50 per hari, pertumbuhan 7% per bulan, faktor musim, dan event pada bulan ke-3, 6, 9, dan 12. Kontribusi reguler = transaksi × 30 hari × Rp19.950. Arus kas bersih = kontribusi reguler + kontribusi event − biaya tetap Rp82 juta. Saldo kumulatif dimulai dari −Rp1.060 juta.
+Bulan
+Tren/hari
+Faktor musim
+Transaksi/hari
+Pendapatan F&B (Rp juta)
+Pendapatan event (Rp juta)
+Arus kas bersih (Rp juta)
+Saldo kumulatif (Rp juta)
+1 (Agu 2027)
+50,0
+0,90
+45,0
+40,5
+0,0
+−55,1
+−1.115
+2 (Sep)
+53,5
+1,00
+53,5
+48,1
+0,0
+−50,0
+−1.165
+3 (Okt)
+57,2
+1,00
+57,2
+51,5
+6,2
+−42,7
+−1.208
+4 (Nov)
+61,3
+1,00
+61,3
+55,1
+0,0
+−45,3
+−1.253
+5 (Des)
+65,5
+1,00
+65,5
+59,0
+0,0
+−42,8
+−1.296
+6 (Jan 2028)
+70,1
+0,80
+56,1
+50,5
+6,2
+−43,4
+−1.339
+7 (Feb)
+75,0
+0,80
+60,0
+54,0
+0,0
+−46,1
+−1.385
+8 (Mar)
+80,3
+1,00
+80,3
+72,3
+0,0
+−33,9
+−1.419
+9 (Apr)
+85,9
+1,00
+85,9
+77,3
+6,2
+−25,6
+−1.445
+10 (Mei)
+91,9
+1,00
+91,9
+82,7
+0,0
+−27,0
+−1.472
+11 (Jun)
+98,4
+1,00
+98,4
+88,5
+0,0
+−23,1
+−1.495
+12 (Jul)
+105,2
+0,75
+78,9
+71,0
+6,2
+−29,7
+−1.525
+
+ 
+Setiap bulan tahun pertama masih rugi operasional karena transaksi (45–105 per hari) di bawah BEP ±134–137 per hari. Saldo kumulatif akhir tahun pertama −Rp1.525 juta (termasuk capex). Arus kas bulanan baru positif pada bulan normal sejak bulan ke-15, tetapi bulan musim sepi (Januari–Februari dan Juli) masih negatif, sehingga defisit kumulatif memuncak di Rp1.569 juta pada bulan ke-19 (Februari 2029). Mulai bulan ke-20 arus kas bulanan positif secara konsisten, kecuali Juli.
+6.7 Cara Membaca Hasil
+Pesimis: batas kapasitas (±130 transaksi/hari) berada di bawah BEP (±137), sehingga bisnis tidak balik modal bagaimanapun pertumbuhannya. Opsi: kurangi biaya tetap atau naikkan belanja per pelanggan.
+Dasar: arus kas operasional bulanan positif pada bulan normal sejak bulan ke-15, dan konsisten sejak bulan ke-20 (kecuali Juli). Arus kas tahunan positif sejak tahun ke-3 (Rp175 juta), tetapi investasi belum kembali dalam 5 tahun (NPV −Rp878 juta).
+Optimis: NPV +Rp439 juta, IRR 23,2%, payback bulan ke-40. Skenario ini bergantung pada permintaan yang mendekati kapasitas penuh sejak tahun ke-3.
+Angka belanja Rp30.000 membuat bisnis sangat bergantung pada volume. Kontribusi per transaksi turun ±29% dibanding versi lama, sehingga BEP naik dari ±103 menjadi ±137 transaksi/hari.
+Seluruh angka adalah simulasi berdasarkan asumsi di atas, bukan jaminan hasil.
+
+6.8 Cara Memperbaiki Ekonomi Bisnis
+Gunakan bangunan yang lebih murah direnovasi dan menegosiasikan masa bebas sewa saat renovasi.
+Buka bertahap: lantai 1 lebih dulu, lantai 2 menyusul setelah arus pelanggan terbukti.
+Tingkatkan pendapatan per pelanggan lewat paket member, minimum order, dan retail.
+Jaga HPP dengan menu pendek yang bahan bakunya saling berbagi (satu dasar saus untuk tteokbokki, ramyeon, dan ayam).
+7. Branding
+Bagian ini disiapkan untuk memuat identitas merek bisnis. Nama bisnis, logo, dan elemen visual akan dimasukkan setelah keputusan branding ditetapkan. Seluruh strategi pemasaran pada Bagian 8 akan mengacu pada identitas yang dirumuskan di sini.
+Nama Bisnis: Gongbu Cafe
+Logo: 
+
+Arti Logo Kucing: 
+Kucing yang tertidur lelap di atas buku melambangkan kenyamanan, ketenangan, dan waktu istirahat yang hangat di sela belajar hangat (휴식) belajar (공부).
+Arti Nama Gongbu Cafe:
+Gongbu: Belajar
+Cafe: Kafe
+Arti Bahasa Korea (공부•한 모금·휴식):
+Belajar, Seteguk, Istirahat
+
+Elemen identitas lainnya (warna, tipografi, gaya visual, tagline): 
+
+8. Marketing Plan
+8.1 Posisi Pemasaran
+Gongbu diposisikan sebagai tempat belajar paling nyaman di kawasan kampus yang bernuansa Korea (lihat Bagian 3.5). Semua materi promosi bertumpu pada dua janji: ruangnya tenang karena zonasi ditegakkan staf, dan pesanan tidak dibiarkan menggantung. Janji kedua dipilih karena di situlah kedua kompetitor di Bagian 3.4.1 kehilangan nilai. Angka kecepatan baru boleh dipublikasikan setelah waktu tunggu diukur sendiri pada soft opening.
+8.2 Strategi dan Program
+Buktikan dulu, janjikan kemudian. Konten Instagram dan TikTok memuat suasana belajar, ASMR ramyeon, dan rutinitas WFH, ditambah satu seri yang memperlihatkan hal yang jarang dibuktikan kafe lain: colokan di tiap kursi dan tes kecepatan wifi, direkam di Silent Zone pukul 20.00. Calon pelanggan yang sering kecewa pada colokan mati akan percaya video semacam itu lebih dari kalimat "wifi kencang".
+Layanan dijadikan bahan promosi. Soft opening Juli 2027 dipakai sebagai uji layanan: mahasiswa dan pekerja WFH diundang terbatas, waktu tunggu dan keluhan dicatat, perbaikan dilakukan sebelum grand opening. Keluhan lambat dan komunikasi muncul di 4 dari 14 review Cafe Jalan Korea, dan itu paling mahal bila pertama kali muncul sebagai review publik. Setelah buka, QR di meja mengajak pelanggan yang puas menulis review di Google Maps, setiap review negatif dibalas, dan dashboard analisis review yang sama dijalankan tiap bulan terhadap review Gongbu dan kedua kompetitor. Sasarannya porsi keluhan layanan yang lebih kecil daripada mereka.
+Harga mengikuti rentang pesaing. Menu inti Rp25–50 ribu, paket sharing sampai sekitar Rp75 ribu. Menaikkan harga di atas itu sulit dibenarkan sebelum reputasi layanan terbentuk 
+Program dan kemitraan
+Kemitraan: UKM/HMJ kampus, klub K-pop dan bahasa Korea, dosen pembimbing skripsi. Kelas bahasa dan klub TOPIK (Bagian 2.2) ditawarkan ke komunitas pelajar bahasa Korea di kedua kampus.
+Program musim ujian: exam pass, paket begadang, dan promo kelompok, dengan jam buka diperpanjang.
+Program loyalty: stamp card atau poin, serta harga khusus mahasiswa pada jam sepi.
+Waktu pembukaan: mendekati awal semester agar langsung bertemu mahasiswa baru, dengan kampanye khusus mahasiswa baru pada grand opening.
+Segmen WFH: WFH pass dan paket keanggotaan untuk mengisi jam pagi–siang dan masa libur semester.
+8.3 Sumber Pendapatan yang Didukung Pemasaran
+Paket member harian, mingguan, dan bulanan
+Sewa area untuk event, kelas, dan komunitas
+Retail snack dan minuman Korea
+8.4 Anggaran
+Anggaran pemasaran rutin diasumsikan ±Rp5 juta per bulan dalam biaya tetap, ditambah Rp40 juta untuk branding, signage, dan pra-pembukaan pada dana awal (lihat Bagian 6).
+9. Risk Assessment
+Risiko
+Mitigasi
+Pelanggan duduk lama tanpa belanja
+Minimum order, aturan makanan luar, atau batas durasi pada jam ramai
+Bising bercampur ke area tenang
+Pisah lantai, peredam suara, aturan tertulis, dan staf yang konsisten menegur
+Libur semester
+Dana cadangan, program WFH, event, dan paket liburan
+Keluhan tetangga atau lalu lintas
+Parkir cukup, petugas parkir, batas jam area bermain, dan komunikasi dengan RT/RW sebelum buka
+Perizinan dan bangunan
+Cek PBG, peruntukan lahan, dan kondisi struktur sebelum tanda tangan sewa
+Tren Korea memudar
+Kuatkan identitas sebagai tempat belajar dengan layanan nyata (wifi, colokan, ketenangan), sehingga Korea menjadi tema, bukan satu-satunya alasan datang
+Risiko banjir di lokasi
+Cek riwayat genangan di alamat spesifik sebelum menyewa (lihat Bagian 4.2)
+Risiko finansial: skenario dasar belum balik modal dalam 5 tahun
+Opsi hemat, buka bertahap, peningkatan pendapatan per pelanggan, dan validasi asumsi dengan data riil (lihat Bagian 6.5 dan 6.6)
+
+10. Appendix
+Lampiran A. Rencana Waktu
+Periode
+Kegiatan
+Des 2026 – Feb 2027
+Survei pelanggan dan kompetitor, penilaian lokasi, negosiasi dan pemilihan bangunan, finalisasi anggaran
+Mar – Jun 2027
+Desain interior, perizinan, renovasi, rekrutmen tim, uji menu
+Jul 2027
+Soft opening terbatas dan penyesuaian operasional
+Agu – Sep 2027
+Grand opening bertepatan dengan awal tahun ajaran baru, kampanye mahasiswa baru
+
+Jadwal dapat bergeser. Kunci utamanya adalah membuka sebelum atau tepat saat perkuliahan semester ganjil dimulai.
+Lampiran B. Denah Gongbu Cafe
+
+Lampiran C. Langkah Berikutnya
+Tetapkan anggaran dan sumber dana (modal sendiri, mitra, atau pinjaman).
+Jalankan survei dan hitung arus pengunjung di kedua lokasi, lalu isi kerangka penilaian pada Bagian 4.1.
+Minta penawaran bangunan di tiap kawasan dan validasi biaya renovasi dengan kontraktor.
+Uji menu dan harga lewat pop-up kecil atau pre-order di kampus.
+Perbarui Bagian 6 dengan angka riil, lalu hitung ulang titik impas.
+Lampiran D. Sumber Riset Singkat
+Detik Jatim, rekomendasi kafe ala Korea di Surabaya (Jan 2024).
+What's New Indonesia, panduan kafe Korea dan restoran Korea di Surabaya.
+Wanderlog, informasi Kopi Titik Koma Tenggilis dan Dharmawangsa.
+Skripsi UPN Jatim (bab 1), profil Titik Koma sejak 2016 dengan 50+ outlet.
+Repository UKWMS dan jurnal Petra, informasi One Eighteenth Coffee Siwalankerto.
+Rumah123, panduan kafe nugas dekat ITS (contoh zonasi The Localist).
+JawaPos, penanganan titik banjir Surabaya, Oktober 2026.
+Jurnal e-Komunikasi UK Petra, jumlah mahasiswa aktif semester gasal 2017/2018.
+Korea Times dan Herald Corp, budaya dan bisnis study cafe di Korea.
+
+Lampiran E. Hasil Analisis AI Dashboard terhadap kompetitor
+ 
+
+
+
+
+
+
+
+
+
+Sources: 
+https://bry678yang-gif.github.io/AIFB-AI-DASHBOARD-WEEK-12/
+

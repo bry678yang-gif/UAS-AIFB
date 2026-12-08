@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal Generator</title>
+  <link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+  <div id="app">
+    <header class="page-header">
+      <h1>Proposal Generator</h1>
+      <p class="subtitle">Susun proposal kelayakan bisnis lengkap dengan bantuan AI</p>
+    </header>
+    <main class="page-main">
+      <div class="card input-card">
+        <h2>Konfigurasi</h2>
+        <div class="form-group">
+          <label for="apiKey">OpenRouter API Key</label>
+          <input type="password" id="apiKey" placeholder="sk-or-v1-..." autocomplete="off">
+          <p class="hint">Key disimpan hanya di browser ini dan dikirim langsung ke openrouter.ai.</p>
+        </div>
+        <div class="form-group">
+          <label for="model">Model</label>
+          <input type="text" id="model" placeholder="openrouter/free" autocomplete="off">
+          <p class="hint">Cari nama model di openrouter.ai/models.</p>
+        </div>
+        <div class="form-group">
+          <label for="extraNote">Catatan / input tambahan untuk AI <span class="opt">(opsional)</span></label>
+          <textarea id="extraNote" rows="4" placeholder="Mis. Fokuskan ke investor, gunakan nada lebih formal, tekankan keunggulan zonasi, asumsikan sewa Rp 18 juta/bulan, hindari istilah teknis..."></textarea>
+          <p class="hint">Catatan ini dipakai di semua section, termasuk saat Coba lagi dan Revisi. Disimpan di browser ini.</p>
+        </div>
+        <div class="form-group">
+          <label>
+            <input type="checkbox" id="useLocalData" checked>
+            Gunakan data sumber lokal sebagai knowledge base
+          </label>
+        </div>
+        <div class="form-group" id="customDataWrap" style="display:none">
+          <label for="customData">Data sumber</label>
+          <textarea id="customData" rows="8" placeholder="Tempel data sumber di sini"></textarea>
+        </div>
+        <div class="row">
+          <button id="btnGenerate" class="btn-primary" type="button">Generate Proposal Lengkap</button>
+          <button id="btnDownload" class="btn-primary" type="button" disabled style="display:none">⬇ Download DOCX</button>
+          <button id="btnPrint" class="btn-ghost" type="button" disabled style="display:none">🖨 Print halaman</button>
+        </div>
+        <p id="genStatus" class="status" aria-live="polite"></p>
+      </div>
+
+      <div class="card progress-card" id="progressCard" style="display:none">
+        <h3>🔄 Sedang Generate...</h3>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        <p id="progressText" class="mut">Memulai...</p>
+        <div class="section-status" id="sectionStatus"></div>
+      </div>
+
+      <div id="outputContainer" class="output-container"></div>
+    </main>
+    <footer class="page-footer">
+      <small>Dibuat dengan bantuan AI. Periksa kembali isinya sebelum digunakan.</small>
+    </footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
+  <script src="config.js?v=6"></script>
+  <script src="app.js?v=6"></script>
+</body>
+</html>
